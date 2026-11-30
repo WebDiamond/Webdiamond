@@ -10,14 +10,6 @@
 
 ---
 
-<h3 align="center">⚡ How to reach me ⚡</h3>
-
-- <a href="https://discord.gg/TUO_INVITO"><img src="https://cdn.simpleicons.org/discord" width="16" height="16" alt="Discord" /></a> Check out my [Discord server](https://discord.gg/TUO_INVITO)
-- <a href="https://patreon.com/TUO_NOME"><img src="https://cdn.simpleicons.org/patreon" width="16" height="16" alt="Patreon" /></a> Support me on [Patreon](https://patreon.com/TUO_NOME)
-- <a href="https://youtube.com/@TUO_CANALE"><img src="https://cdn.simpleicons.org/youtube" width="16" height="16" alt="YouTube" /></a> Visit my [YouTube channel](https://youtube.com/@TUO_CANALE)
-
----
-
 <h3 align="center">Languages and Tools</h3>
 
 <p align="center">
